@@ -1,0 +1,38 @@
+body {
+    background-color: #121212;
+    color: white;
+    margin: 0;
+}
+
+header {
+    background-color: #090809;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+nav a{
+    color:white;
+    font-weight: bold;
+}
+nav{
+    background-color: black;
+    padding: 10px;
+}
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 90%;
+}
+
+
